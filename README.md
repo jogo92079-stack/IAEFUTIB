@@ -1,5 +1,6 @@
 # Legend AI Assistant
 
+
 App Android nativo (Kotlin, sem dependências externas, sem root) que lê o radar do jogo via
 MediaProjection, decide a jogada no `TacticalRadarEngine` (HSV) e executa toques via AccessibilityService.
 
